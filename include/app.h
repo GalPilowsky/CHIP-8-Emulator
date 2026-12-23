@@ -2,9 +2,12 @@
 #define APP_H
 
 #include <SDL.h>
+#include "chip8.h"
 
-#define SCREEN_WIDTH 1280
-#define SCREEN_HEIGHT 720
+#define PIXEL_SCALE 15
+
+#define SCREEN_WIDTH (DISPLAY_W*PIXEL_SCALE)
+#define SCREEN_HEIGHT (DISPLAY_H*PIXEL_SCALE)
 
 typedef struct{
     SDL_Window *window;

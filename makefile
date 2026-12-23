@@ -31,4 +31,9 @@ clean:
 
 web:
 	mkdir -p docs
-	emcc $(SRCS) -std=c99 -O2 -I$(INC_DIR) -s USE_SDL=2 -o docs/index.html
+	emcc $(SRCS) -std=c99 -O2 -I$(INC_DIR) \
+		-s USE_SDL=2 \
+		-s EXPORTED_RUNTIME_METHODS='["ccall"]' \
+		--preload-file roms \
+		--shell-file shell.html \
+		-o docs/index.html

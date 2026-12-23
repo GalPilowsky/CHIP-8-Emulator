@@ -19,6 +19,25 @@
     "output": "build/app.o"
   },
   {
+    "file": "src/chip8.c",
+    "arguments": [
+      "/usr/bin/clang",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-I/opt/homebrew/include/SDL2",
+      "-D_THREAD_SAFE",
+      "-c",
+      "src/chip8.c",
+      "-o",
+      "build/chip8.o"
+    ],
+    "directory": "/Users/gal/Desktop/CHIP-8 Emulator",
+    "output": "build/chip8.o"
+  },
+  {
     "file": "src/main.c",
     "arguments": [
       "/usr/bin/clang",

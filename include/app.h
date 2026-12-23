@@ -13,6 +13,7 @@ typedef struct{
     SDL_Window *window;
     SDL_Renderer *renderer;
     int running;
+    Chip8 cpu;
 } AppState;
 
 void initSDL(AppState* state);

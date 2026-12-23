@@ -135,7 +135,7 @@ void chip8_cycle(Chip8 *cpu){
         }
 
         default:
-            fprintf(stderr, "Unkown opcode: 0x%04X", opcode);
+            fprintf(stderr, "Unkown opcode: 0x%04X\n", opcode);
         
     }
 

@@ -41,4 +41,4 @@ Press **`Esc`** to quit on desktop. In the browser demo, click any game button b
 brew install sdl2
 
 make
-./chip-8_emulator roms/Pong.ch8
+./chip-8_emulator roms/Pong2.ch8

@@ -2,7 +2,7 @@
 
 A from-scratch **CHIP-8** virtual machine and emulator written in **C99** with **SDL2**, compiled to **WebAssembly** via **Emscripten** so games run directly in the browser.
 
-<h3 align="center"><a href="https://galpilowsky.github.io/CHIP-8-Emulator/">Play Live Demo</a></h3>
+<h1 align="center"><a href="https://galpilowsky.github.io/CHIP-8-Emulator/">Play Live Demo</a></h3>
 
 <p align="center">
   <img width="1418" height="758" alt="CHIP-8 Emulator Screenshot" src="https://github.com/user-attachments/assets/0a24e014-8fce-485f-84b3-1eca1aa05550" />
